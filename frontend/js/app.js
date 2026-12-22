@@ -34,8 +34,6 @@ const EMOJI_SUB = {
   "Café frío": "🧊",
   "Té y aromática": "🍵",
   Chocolates: "🍫",
-  "Cervezas (+18)": "🍺",
-  "Vinos (+18)": "🍷",
 };
 const LS_SEL = "combo-cumple:seleccion";
 const LS_DRAFT = "combo-cumple:borrador";
