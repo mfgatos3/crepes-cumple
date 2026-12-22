@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1b120e">
+  <title>Cumple 15 de Federico 🎂 · Elige tu combo</title>
+  <meta name="description" content="Elige tu postre + bebida para el cumple 15 de Federico antes de llegar a Crepes & Waffles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧇</text></svg>">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <span class="status" id="status" title="Estado del servidor"><i></i><span>Conectando…</span></span>
+      <p class="hero__kicker">Crepes &amp; Waffles</p>
+      <h1 id="event-title">Federico cumple 15 🎂</h1>
+      <p class="hero__sub">Elige <b>1 postre</b> + <b>1 bebida</b> · los dos que más te gusten</p>
+    </div>
+  </header>
+
+  <!-- Pedidos enviados desde este dispositivo -->
+  <div class="notice" id="prev-order" hidden></div>
+
+  <!-- Paso 1 visible desde el inicio: nombre del invitado -->
+  <section class="guest-box" id="guest-box" aria-label="Datos del invitado">
+    <div class="guest-box__card">
+      <div class="guest-box__head">
+        <h2>👤 ¿Para quién es este pedido?</h2>
+        <span class="guest-box__hint">Puedes enviar varios pedidos desde este celular usando nombres distintos</span>
+      </div>
+      <div class="guest-box__fields">
+        <label class="field" id="main-name-field">
+          <span>Tu nombre y apellido <em>*</em></span>
+          <input id="nombre-main" maxlength="60" autocomplete="name" placeholder="Ej: Mateo Gómez">
+        </label>
+        <label class="field">
+          <span>Notas o alergias <small>(opcional)</small></span>
+          <input id="notas-main" maxlength="300" placeholder="Ej: sin nueces, salsa de arequipe, Coca-Cola Zero…">
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <div class="toolbar" id="toolbar">
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.96 12.06l4.24 4.24-1.41 1.41-4.24-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+      <input id="search" type="search" placeholder="Buscar: nutella, fresa, limonada…" autocomplete="off" enterkeyhint="search">
+    </label>
+    <nav class="chips" id="chips" aria-label="Categorías"></nav>
+  </div>
+
+  <main id="menu" class="menu" aria-live="polite">
+    <p class="loading">Cargando menú…</p>
+  </main>
+  <p class="empty" id="empty" hidden>No encontramos nada con esa búsqueda 🤔</p>
+
+  <footer class="foot">
+    Imágenes ilustrativas, sujeto a disponibilidad en el restaurante.<br>
+    Si tienes alergias o quieres especificar una salsa/sabor, anótalo arriba o al confirmar.
+  </footer>
+
+  <!-- Bandeja inferior con el combo seleccionado (sin precios) -->
+  <aside class="tray" id="tray" aria-label="Tu combo">
+    <div class="tray__slots">
+      <button class="slot" id="slot-postre" data-tipo="postre" type="button">
+        <span class="slot__label">🍨 Postre</span>
+        <span class="slot__name">Toca para elegir</span>
+      </button>
+      <span class="tray__plus">+</span>
+      <button class="slot" id="slot-bebida" data-tipo="bebida" type="button">
+        <span class="slot__label">🥤 Bebida</span>
+        <span class="slot__name">Toca para elegir</span>
+      </button>
+    </div>
+    <div class="budget">
+      <div class="budget__bar"><div class="budget__fill" id="budget-fill"></div></div>
+      <div class="budget__row">
+        <span id="budget-msg">Elige 1 postre y 1 bebida</span>
+        <strong id="budget-step">0 / 2</strong>
+      </div>
+    </div>
+    <button class="btn btn--primary" id="btn-continuar" type="button" disabled>Enviar pedido</button>
+  </aside>
+
+  <!-- Confirmación -->
+  <dialog id="dlg" class="dlg">
+    <form id="form" class="dlg__body" novalidate>
+      <button type="button" class="dlg__close" id="dlg-close" aria-label="Cerrar">✕</button>
+      <h2>Confirma tu pedido</h2>
+      <ul class="dlg__summary" id="dlg-summary"></ul>
+      <label class="field">
+        <span>¿A nombre de quién va? <em>*</em></span>
+        <input id="nombre" name="nombre" maxlength="60" autocomplete="name" required placeholder="Ej: Mateo Gómez">
+        <small class="field__err" id="nombre-err" hidden>Escribe tu nombre para saber quién pidió este combo.</small>
+      </label>
+      <label class="field">
+        <span>Notas / alergias <small>(opcional)</small></span>
+        <textarea id="notas" name="notas" maxlength="300" rows="2" placeholder="Ej: sin nueces, salsa de arequipe, Coca-Cola Zero…"></textarea>
+      </label>
+      <p class="form-error" id="form-error" hidden></p>
+      <button class="btn btn--primary" id="btn-enviar" type="submit">Confirmar y enviar</button>
+    </form>
+    <div class="dlg__body dlg__ok" id="dlg-ok" hidden>
+      <div class="big">🎉</div>
+      <h2 id="ok-title">¡Pedido guardado!</h2>
+      <p id="ok-text"></p>
+      <div class="dlg__actions">
+        <button class="btn btn--primary" id="btn-otro" type="button">➕ Pedir para otra persona</button>
+        <button class="btn btn--ghost" id="btn-ok" type="button">Listo</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

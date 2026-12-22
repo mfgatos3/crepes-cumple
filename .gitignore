@@ -1,0 +1,7 @@
+backend/.venv/
+backend/pedidos.json
+backend/pedidos.*.json
+backend/*.tmp
+__pycache__/
+*.pyc
+.DS_Store
