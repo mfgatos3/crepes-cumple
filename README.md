@@ -1,5 +1,7 @@
 # 🎂 Combo de cumpleaños · Crepes & Waffles
 
+> 🤖 **¿Estás abriendo esto con Antigravity en otra PC o laptop de respaldo?** Lee **[AGENTS.md](AGENTS.md)**: tiene todas las instrucciones paso a paso para levantar el servidor, crear el nuevo túnel de Cloudflare, reconectar GitHub Pages y recuperar pedidos previos.
+
 Los invitados escriben su nombre y eligen **1 postre + 1 bebida** desde el celular (sin ver precios ni límite); tú ves el consolidado con precios y total de la cuenta en `/resumen`.
 
 ```
