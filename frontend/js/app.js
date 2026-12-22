@@ -5,7 +5,7 @@
    ========================================================================== */
 
 // 👇 Cambia esto por tu URL de Cloudflare Tunnel (https://xxxx.trycloudflare.com)
-const API_URL = "https://festival-fighters-conscious-hostel.trycloudflare.com";
+const API_URL = "https://suspended-interested-activity-sweet.trycloudflare.com";
 
 // Truco: también puedes pasarla en el link sin volver a publicar:
 //   https://tuusuario.github.io/repo/?api=https://xxxx.trycloudflare.com
