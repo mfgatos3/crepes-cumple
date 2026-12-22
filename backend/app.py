@@ -52,11 +52,21 @@ _lock = threading.Lock()
 # ----------------------------------------------------------------------------
 # Utilidades
 # ----------------------------------------------------------------------------
+def cargar_menu_completo() -> tuple[dict[str, dict], int]:
+    """Devuelve ({id: producto}, presupuesto_max). Se relee en cada petición."""
+    data = json.loads(MENU_PATH.read_text(encoding="utf-8"))
+    if isinstance(data, dict):
+        productos = data["productos"]
+        max_combo = int(data.get("presupuesto_max") or 0)
+    else:
+        productos = data
+        max_combo = 0
+    return {p["id"]: p for p in productos}, max_combo
+
+
 def cargar_menu() -> dict[str, dict]:
     """Devuelve {id: producto}. Se relee en cada petición para que edites menu.json en caliente."""
-    data = json.loads(MENU_PATH.read_text(encoding="utf-8"))
-    productos = data["productos"] if isinstance(data, dict) else data
-    return {p["id"]: p for p in productos}
+    return cargar_menu_completo()[0]
 
 
 def cargar_pedidos() -> list[dict]:
@@ -147,7 +157,7 @@ def crear_pedido():
     if len(notas) > 300:
         return error("Las notas son demasiado largas (máx. 300 caracteres).")
 
-    menu = cargar_menu()
+    menu, max_combo = cargar_menu_completo()
     postre = menu.get(postre_id)
     bebida = menu.get(bebida_id)
     if not postre or postre.get("categoria") == "Bebidas":
@@ -156,6 +166,8 @@ def crear_pedido():
         return error("Bebida inválida.")
 
     total = int(postre["precio"]) + int(bebida["precio"])
+    if max_combo > 0 and total > max_combo:
+        return error("Esa combinación no está disponible. Elige otra opción para tu combo.")
 
     pedido = {
         "id": uuid.uuid4().hex[:8],

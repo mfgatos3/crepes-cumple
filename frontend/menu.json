@@ -1,6 +1,7 @@
 {
   "restaurante": "Crepes & Waffles",
   "moneda": "COP",
+  "presupuesto_max": 35000,
   "categorias": [
     "Crepes",
     "Waffles",
@@ -675,21 +676,6 @@
       "descripcion": "Toda la frescura de nuestros helados de Limón, Mora y Maracuyá con crema chantilly.",
       "alergenos": [
         "leche"
-      ]
-    },
-    {
-      "id": "fondue-crepes-waffles",
-      "nombre": "Fondue Crepes & Waffles",
-      "categoria": "Copas",
-      "subcategoria": "Amantes del chocolate",
-      "precio": 31400,
-      "imagen": "",
-      "descripcion": "Cinco sabores de helado: Chocolate, Vainilla, Arequipe, Fresa y Ron con Pasas, con brownie, banano, melocotón, fresas, galletas y salsa de chocolate caliente.",
-      "alergenos": [
-        "leche",
-        "gluten",
-        "huevo",
-        "licor"
       ]
     },
     {

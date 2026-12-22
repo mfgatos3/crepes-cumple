@@ -49,6 +49,7 @@ const state = {
   byId: new Map(),
   cards: new Map(),
   sel: { postre: null, bebida: null },
+  maxCombo: 0,
   filtro: "Todos",
   q: "",
 };
@@ -65,6 +66,7 @@ async function init() {
     if (!res.ok) throw new Error(res.status);
     const data = await res.json();
     state.productos = Array.isArray(data) ? data : data.productos;
+    state.maxCombo = !Array.isArray(data) && Number(data.presupuesto_max) > 0 ? Number(data.presupuesto_max) : 0;
   } catch {
     $("#menu").innerHTML = `<p class="loading">No pude cargar <code>menu.json</code> 😕<br><small>Si abriste el archivo con doble clic, sirve la carpeta con <code>python -m http.server</code>.</small></p>`;
     return;
@@ -77,6 +79,10 @@ async function init() {
     const s = JSON.parse(localStorage.getItem(LS_SEL) || "{}");
     if (state.byId.has(s.postre)) state.sel.postre = s.postre;
     if (state.byId.has(s.bebida)) state.sel.bebida = s.bebida;
+    if (state.sel.postre && state.sel.bebida && !comboValido(state.byId.get(state.sel.postre), state.byId.get(state.sel.bebida))) {
+      state.sel.bebida = null;
+      localStorage.setItem(LS_SEL, JSON.stringify(state.sel));
+    }
     const d = JSON.parse(localStorage.getItem(LS_DRAFT) || "{}");
     if (d.nombre) $("#nombre-main").value = d.nombre;
     if (d.notas) $("#notas-main").value = d.notas;
@@ -86,6 +92,7 @@ async function init() {
   renderMenu();
   bindUI();
   showSentOrders();
+  applyFilter();
   update();
 }
 
@@ -180,16 +187,41 @@ function cardEl(p) {
 }
 
 /* ------------------------------ Filtros ------------------------------ */
+function comboValido(a, b) {
+  if (!state.maxCombo || !a || !b) return true;
+  return Number(a.precio) + Number(b.precio) <= state.maxCombo;
+}
+
+function esCompatible(p) {
+  if (!state.maxCombo) return true;
+  const postre = state.sel.postre ? state.byId.get(state.sel.postre) : null;
+  const bebida = state.sel.bebida ? state.byId.get(state.sel.bebida) : null;
+  if (postre && bebida) return true; // Ambos elegidos: deja ver todo para cambiar
+  const t = tipoDe(p);
+  if (t === "bebida" && postre) return comboValido(postre, p);
+  if (t === "postre" && bebida) return comboValido(p, bebida);
+  return true;
+}
+
 function applyFilter() {
   const terms = norm(state.q).split(/\s+/).filter(Boolean);
   let visibles = 0;
+  let totalCompat = 0;
+  const catCompat = Object.fromEntries(CATEGORIAS.map((c) => [c, 0]));
   for (const section of document.querySelectorAll(".section")) {
-    const catOk = state.filtro === "Todos" || section.dataset.cat === state.filtro;
+    const cat = section.dataset.cat;
+    const catOk = state.filtro === "Todos" || cat === state.filtro;
     let secCount = 0;
     for (const group of section.querySelectorAll(".group")) {
       let gCount = 0;
       for (const card of group.querySelectorAll(".card")) {
-        const ok = catOk && terms.every((t) => card._search.includes(t));
+        const p = state.byId.get(card.dataset.id);
+        const compat = esCompatible(p);
+        if (compat) {
+          catCompat[cat] = (catCompat[cat] || 0) + 1;
+          totalCompat++;
+        }
+        const ok = catOk && compat && terms.every((t) => card._search.includes(t));
         card.hidden = !ok;
         if (ok) gCount++;
       }
@@ -200,7 +232,12 @@ function applyFilter() {
     visibles += secCount;
   }
   $("#empty").hidden = visibles > 0;
-  document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", c.dataset.cat === state.filtro));
+  document.querySelectorAll(".chip").forEach((c) => {
+    const cat = c.dataset.cat;
+    c.setAttribute("aria-pressed", cat === state.filtro);
+    const sm = $("small", c);
+    if (sm) sm.textContent = cat === "Todos" ? totalCompat : (catCompat[cat] || 0);
+  });
 }
 
 function setFiltro(cat, scroll = true) {
@@ -215,20 +252,46 @@ function setFiltro(cat, scroll = true) {
 }
 
 /* ------------------------------ Selección ------------------------------ */
+let jumpTimer;
+function scrollToBebidas() {
+  if (state.q) {
+    $("#search").value = "";
+    state.q = "";
+    applyFilter();
+  }
+  if (state.filtro !== "Todos" && state.filtro !== "Bebidas") {
+    setFiltro("Bebidas", true);
+    return;
+  }
+  const sec = document.querySelector('.section[data-cat="Bebidas"]');
+  if (!sec) return;
+  const top = sec.getBoundingClientRect().top + scrollY - $("#toolbar").offsetHeight - 8;
+  scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+}
+
 function toggle(id) {
   const p = state.byId.get(id);
   if (!p) return;
   const t = tipoDe(p);
+  clearTimeout(jumpTimer);
   if (state.sel[t] === id) {
     state.sel[t] = null;
   } else {
     state.sel[t] = id;
     const otro = t === "postre" ? "bebida" : "postre";
+    const otroProd = state.sel[otro] ? state.byId.get(state.sel[otro]) : null;
+    if (otroProd && !comboValido(p, otroProd)) {
+      state.sel[otro] = null;
+    }
     if (!state.sel[otro]) {
       toast(t === "postre" ? "¡Postre elegido! Ahora elige tu bebida 🥤" : "¡Bebida elegida! Ahora elige tu postre 🍨");
+      if (t === "postre") {
+        jumpTimer = setTimeout(scrollToBebidas, 220);
+      }
     }
   }
   localStorage.setItem(LS_SEL, JSON.stringify(state.sel));
+  applyFilter();
   update();
 }
 
@@ -428,6 +491,7 @@ async function submit(e) {
     $("#notas-main").value = "";
     $("#nombre").value = "";
     $("#notas").value = "";
+    applyFilter();
     update();
     showSentOrders();
 
