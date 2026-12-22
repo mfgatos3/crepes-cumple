@@ -1,22 +1,90 @@
 {
   "restaurante": "Crepes & Waffles",
   "moneda": "COP",
-  "presupuesto_max": 30000,
   "categorias": [
     "Crepes",
     "Waffles",
-    "Gofres",
     "Copas",
     "Helados",
     "Bebidas"
   ],
   "productos": [
     {
+      "id": "crepe-mantequilla-azucar",
+      "nombre": "Crepe Mantequilla y Azúcar",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 10100,
+      "imagen": "",
+      "descripcion": "Crepe clásico con mantequilla y azúcar.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo"
+      ]
+    },
+    {
+      "id": "crepe-dulcinea",
+      "nombre": "Crepe Dulcinea",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 14900,
+      "imagen": "",
+      "descripcion": "Crepe con helado de Vainilla, trocitos de piña, salsa inglesa y arequipe.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo"
+      ]
+    },
+    {
+      "id": "crepe-chocolate",
+      "nombre": "Crepe de Chocolate",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 12500,
+      "imagen": "",
+      "descripcion": "Crepe con helado de Vainilla y Chocolate y crema chantilly.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo"
+      ]
+    },
+    {
+      "id": "crepe-arequipe",
+      "nombre": "Crepe de Arequipe",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 12500,
+      "imagen": "",
+      "descripcion": "Crepe con helado de Vainilla y Arequipe y crema chantilly.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo"
+      ]
+    },
+    {
+      "id": "crepe-melocoton",
+      "nombre": "Crepe de Melocotón",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 13400,
+      "imagen": "",
+      "descripcion": "Crepe con helado Old Style, salsa inglesa y crema chantilly.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo"
+      ]
+    },
+    {
       "id": "crepe-nutella",
       "nombre": "Crepe de Nutella®",
       "categoria": "Crepes",
       "subcategoria": "Crepes dulces",
-      "precio": 16900,
+      "precio": 17700,
       "imagen": "img/crepe-nutella.jpg",
       "descripcion": "Crepe de Nutella® con crema chantilly.",
       "alergenos": [
@@ -31,7 +99,7 @@
       "nombre": "Crepe de Nutella® con Fresas",
       "categoria": "Crepes",
       "subcategoria": "Crepes dulces",
-      "precio": 17600,
+      "precio": 18500,
       "imagen": "img/crepe-nutella-fresas.jpg",
       "descripcion": "Crepe de Nutella® con fresas y crema chantilly.",
       "alergenos": [
@@ -46,7 +114,7 @@
       "nombre": "Crepe de Nutella® con Banano",
       "categoria": "Crepes",
       "subcategoria": "Crepes dulces",
-      "precio": 17600,
+      "precio": 18500,
       "imagen": "img/crepe-nutella-banano.jpg",
       "descripcion": "Crepe de Nutella® con banano y crema chantilly.",
       "alergenos": [
@@ -57,11 +125,114 @@
       ]
     },
     {
+      "id": "crepe-nutella-fresa-banano",
+      "nombre": "Crepe de Nutella® con Fresa y Banano",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 18500,
+      "imagen": "",
+      "descripcion": "Crepe de Nutella® con fresa, banano y crema chantilly.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo",
+        "nueces"
+      ]
+    },
+    {
+      "id": "crepe-arequipe-queso",
+      "nombre": "Crepe Arequipe y Queso",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 14200,
+      "imagen": "",
+      "descripcion": "Crepe de arequipe con queso y salsa inglesa.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo"
+      ]
+    },
+    {
+      "id": "crepe-guayaba-queso",
+      "nombre": "Crepe Guayaba y Queso",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 14200,
+      "imagen": "",
+      "descripcion": "Crepe de guayaba con queso y salsa inglesa.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo"
+      ]
+    },
+    {
+      "id": "crepe-frutos-del-bosque",
+      "nombre": "Crepe Frutos del Bosque",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 15600,
+      "imagen": "",
+      "descripcion": "Frutos del bosque con helado Old Style y crema chantilly.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo"
+      ]
+    },
+    {
+      "id": "crepe-suzette",
+      "nombre": "Crepe Suzette",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 13400,
+      "imagen": "",
+      "descripcion": "Crepe con extracto y mermelada de naranja, Triple Sec y crema chantilly.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo",
+        "licor"
+      ]
+    },
+    {
+      "id": "crepe-cocada",
+      "nombre": "Crepe Cocada",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 13900,
+      "imagen": "",
+      "descripcion": "Crepe con arequipe flambé, coco tostado, salsa de arequipe e inglesa y helado de Cocado.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo",
+        "coco",
+        "licor"
+      ]
+    },
+    {
+      "id": "crepe-arequipe-flambe",
+      "nombre": "Crepe Arequipe Flambé",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 15600,
+      "imagen": "",
+      "descripcion": "Crepe de arequipe con caramelo crocante flambeado con brandy, acompañado de helado Old Style.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo",
+        "licor"
+      ]
+    },
+    {
       "id": "crepe-chocolate-fondue",
       "nombre": "Crepe Chocolate Fondue",
       "categoria": "Crepes",
       "subcategoria": "Crepes dulces",
-      "precio": 14800,
+      "precio": 15500,
       "imagen": "img/crepe-chocolate-fondue.jpg",
       "descripcion": "Crepe con fresas y banano, helado de Vainilla, crema chantilly y chocolate.",
       "alergenos": [
@@ -75,7 +246,7 @@
       "nombre": "Crepe Baby Doll",
       "categoria": "Crepes",
       "subcategoria": "Crepes dulces",
-      "precio": 15600,
+      "precio": 16400,
       "imagen": "img/crepe-baby-doll.jpg",
       "descripcion": "Banano fresco, helado de Vainilla, nueces, chocolate caliente y crema chantilly.",
       "alergenos": [
@@ -90,7 +261,7 @@
       "nombre": "Crepe Mont Blanc",
       "categoria": "Crepes",
       "subcategoria": "Crepes dulces",
-      "precio": 17800,
+      "precio": 18700,
       "imagen": "img/crepe-mont-blanc.jpg",
       "descripcion": "Crepe con chocolate blanco, fresas y crema chantilly.",
       "alergenos": [
@@ -104,9 +275,23 @@
       "nombre": "Crepe Cleopatra",
       "categoria": "Crepes",
       "subcategoria": "Crepes dulces",
-      "precio": 14600,
+      "precio": 15300,
       "imagen": "img/crepe-cleopatra.jpg",
       "descripcion": "Crepe con tajadas de banano y fresa, helado de Mora, crema chantilly y salsa de uva e inglesa.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo"
+      ]
+    },
+    {
+      "id": "crepe-lemonberry",
+      "nombre": "Crepe Lemonberry",
+      "categoria": "Crepes",
+      "subcategoria": "Crepes dulces",
+      "precio": 15300,
+      "imagen": "",
+      "descripcion": "Crepe con salsa de limón, ralladura de naranja, fresas y arándanos.",
       "alergenos": [
         "gluten",
         "leche",
@@ -118,7 +303,7 @@
       "nombre": "Waffle Mantequilla y Syrup o Miel",
       "categoria": "Waffles",
       "subcategoria": "Waffles de dulce",
-      "precio": 11200,
+      "precio": 11800,
       "imagen": "img/waffle-mantequilla-syrup.jpg",
       "descripcion": "Con mantequilla y syrup o miel de Montes de María.",
       "alergenos": [
@@ -132,7 +317,7 @@
       "nombre": "Waffle Sencillo con Crema Chantilly",
       "categoria": "Waffles",
       "subcategoria": "Waffles de dulce",
-      "precio": 14200,
+      "precio": 14900,
       "imagen": "img/waffle-sencillo-chantilly.jpg",
       "descripcion": "Con una salsa a elección: arequipe, chocolate, melocotón, inglesa, piña, caramelo, agrás o crema de limón.",
       "alergenos": [
@@ -146,7 +331,7 @@
       "nombre": "Waffle Sencillo con Helado",
       "categoria": "Waffles",
       "subcategoria": "Waffles de dulce",
-      "precio": 15600,
+      "precio": 16400,
       "imagen": "img/waffle-sencillo-helado.jpg",
       "descripcion": "Con una salsa a elección: arequipe, chocolate, melocotón, inglesa, piña, caramelo, agrás o crema de limón.",
       "alergenos": [
@@ -160,9 +345,9 @@
       "nombre": "Waffle Especial",
       "categoria": "Waffles",
       "subcategoria": "Waffles de dulce",
-      "precio": 17900,
+      "precio": 18800,
       "imagen": "img/waffle-especial.jpg",
-      "descripcion": "Con helado y crema chantilly. Escoge de dos a cuatro salsas diferentes (anótalas en notas).",
+      "descripcion": "Con helado y crema chantilly. Escoge de dos a cuatro salsas a tu gusto: arequipe, chocolate, melocotón, inglesa, piña, frutos del bosque, caramelo, agrás o crema de limón (anótalas en notas).",
       "alergenos": [
         "gluten",
         "leche",
@@ -174,7 +359,7 @@
       "nombre": "Waffle de Arequipe",
       "categoria": "Waffles",
       "subcategoria": "Waffles de dulce",
-      "precio": 14600,
+      "precio": 15300,
       "imagen": "img/waffle-arequipe.jpg",
       "descripcion": "Con salsa de arequipe, helado de Vainilla y Arequipe con crema chantilly.",
       "alergenos": [
@@ -188,9 +373,9 @@
       "nombre": "Waffle Arequipe y Banano",
       "categoria": "Waffles",
       "subcategoria": "Waffles de dulce",
-      "precio": 14900,
+      "precio": 15600,
       "imagen": "img/waffle-arequipe-banano.jpg",
-      "descripcion": "Banano fresco con salsa de arequipe y chocolate, helado de Vainilla y Arequipe con crema chantilly.",
+      "descripcion": "Tajadas de banano fresco con salsa de arequipe y chocolate, helado de Vainilla y Arequipe con crema chantilly.",
       "alergenos": [
         "gluten",
         "leche",
@@ -202,7 +387,7 @@
       "nombre": "Waffle de Nutella®",
       "categoria": "Waffles",
       "subcategoria": "Waffles de dulce",
-      "precio": 17600,
+      "precio": 18500,
       "imagen": "img/waffle-nutella.jpg",
       "descripcion": "Con helado de Vainilla y crema chantilly.",
       "alergenos": [
@@ -217,7 +402,7 @@
       "nombre": "Waffle Nutella® y Banano",
       "categoria": "Waffles",
       "subcategoria": "Waffles de dulce",
-      "precio": 17900,
+      "precio": 18800,
       "imagen": "img/waffle-nutella-banano.jpg",
       "descripcion": "Tajadas de banano fresco, helado Old Style y crema chantilly.",
       "alergenos": [
@@ -232,7 +417,7 @@
       "nombre": "Waffle Frutos del Bosque",
       "categoria": "Waffles",
       "subcategoria": "Waffles de dulce",
-      "precio": 15600,
+      "precio": 16400,
       "imagen": "img/waffle-frutos-del-bosque.jpg",
       "descripcion": "Con helado de Vainilla y crema chantilly.",
       "alergenos": [
@@ -242,11 +427,42 @@
       ]
     },
     {
+      "id": "waffle-jardin-de-berries",
+      "nombre": "Waffle Jardín de Berries",
+      "categoria": "Waffles",
+      "subcategoria": "Waffles de dulce",
+      "precio": 18800,
+      "imagen": "",
+      "descripcion": "Triángulos de waffle con exquisita salsa de limón, una mezcla de fresas y arándanos, almendras y helado Old Style.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo",
+        "nueces"
+      ]
+    },
+    {
+      "id": "waffle-chocorochelle",
+      "nombre": "Waffle Chocorochelle",
+      "categoria": "Waffles",
+      "subcategoria": "Waffles de dulce",
+      "precio": 23900,
+      "imagen": "",
+      "descripcion": "Waffle de chocolate con crema crunchy de chocolate con avellanas, helado Choco Rochelle y crema chantilly.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo",
+        "nueces",
+        "maní"
+      ]
+    },
+    {
       "id": "mini-waffle-mantequilla-syrup",
       "nombre": "Mini Waffle Mantequilla y Syrup o Miel",
       "categoria": "Waffles",
       "subcategoria": "Mini waffles",
-      "precio": 11200,
+      "precio": 11800,
       "imagen": "img/mini-waffle-mantequilla-syrup.jpg",
       "descripcion": "Con mantequilla y syrup o miel de Montes de María.",
       "alergenos": [
@@ -260,7 +476,7 @@
       "nombre": "Mini Waffle de Arequipe",
       "categoria": "Waffles",
       "subcategoria": "Mini waffles",
-      "precio": 14600,
+      "precio": 15300,
       "imagen": "img/mini-waffle-arequipe.jpg",
       "descripcion": "Con helado de Vainilla y crema chantilly.",
       "alergenos": [
@@ -274,7 +490,7 @@
       "nombre": "Mini Waffle de Chocolate",
       "categoria": "Waffles",
       "subcategoria": "Mini waffles",
-      "precio": 14600,
+      "precio": 15300,
       "imagen": "img/mini-waffle-chocolate.jpg",
       "descripcion": "Con helado de Vainilla y crema chantilly.",
       "alergenos": [
@@ -284,11 +500,40 @@
       ]
     },
     {
+      "id": "mini-waffle-agras",
+      "nombre": "Mini Waffle de Agrás",
+      "categoria": "Waffles",
+      "subcategoria": "Mini waffles",
+      "precio": 16300,
+      "imagen": "",
+      "descripcion": "Nuestra original salsa de agrás con helado de Vainilla y crema chantilly.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo"
+      ]
+    },
+    {
+      "id": "mini-waffle-bomba-chocolate",
+      "nombre": "Mini Waffle Bomba de Chocolate",
+      "categoria": "Waffles",
+      "subcategoria": "Mini waffles",
+      "precio": 16700,
+      "imagen": "",
+      "descripcion": "Mini Waffle de chocolate con salsa de arequipe, bananos caramelizados y helado de Dulce Tumaco.",
+      "alergenos": [
+        "gluten",
+        "leche",
+        "huevo",
+        "nueces"
+      ]
+    },
+    {
       "id": "mini-waffle-nutella",
       "nombre": "Mini Waffle de Nutella®",
       "categoria": "Waffles",
       "subcategoria": "Mini waffles",
-      "precio": 17600,
+      "precio": 18500,
       "imagen": "img/mini-waffle-nutella.jpg",
       "descripcion": "Con helado de Vainilla y crema chantilly.",
       "alergenos": [
@@ -303,7 +548,7 @@
       "nombre": "Mini Waffle Frutos del Bosque",
       "categoria": "Waffles",
       "subcategoria": "Mini waffles",
-      "precio": 15600,
+      "precio": 16400,
       "imagen": "img/mini-waffle-frutos-del-bosque.jpg",
       "descripcion": "Frutos del bosque con helado de Vainilla y crema chantilly.",
       "alergenos": [
@@ -313,149 +558,43 @@
       ]
     },
     {
-      "id": "mini-waffle-yuca-sencillo",
-      "nombre": "Mini Waffle D'Yuca (Sencillo)",
+      "id": "mini-waffle-primavera",
+      "nombre": "Mini Waffle Primavera",
       "categoria": "Waffles",
-      "subcategoria": "Waffles de sal",
-      "precio": 8900,
-      "imagen": "img/mini-waffle-yuca-sencillo.jpg",
-      "descripcion": "Vegetariano. Panela orgánica molida, mantequilla y jalea de guayaba.",
+      "subcategoria": "Mini waffles",
+      "precio": 15500,
+      "imagen": "",
+      "descripcion": "Con trozos de melocotón y fresa, helado de Mora y crema chantilly.",
       "alergenos": [
-        "leche"
-      ]
-    },
-    {
-      "id": "mini-waffle-yuca-doble",
-      "nombre": "Mini Waffle D'Yuca (Doble)",
-      "categoria": "Waffles",
-      "subcategoria": "Waffles de sal",
-      "precio": 15900,
-      "imagen": "img/mini-waffle-yuca-doble.jpg",
-      "descripcion": "Vegetariano. Panela orgánica molida, mantequilla y jalea de guayaba.",
-      "alergenos": [
-        "leche"
-      ]
-    },
-    {
-      "id": "waffle-dchoclo",
-      "nombre": "Waffle D'Choclo",
-      "categoria": "Waffles",
-      "subcategoria": "Waffles de sal",
-      "precio": 16500,
-      "imagen": "img/waffle-dchoclo.jpg",
-      "descripcion": "Vegetariano. Waffle de maíz relleno de queso, con queso 7 cueros y suero costeño.",
-      "alergenos": [
+        "gluten",
         "leche",
         "huevo"
       ]
     },
     {
-      "id": "gofre-nutella",
-      "nombre": "Gofre de Nutella®",
-      "categoria": "Gofres",
-      "subcategoria": "Gofres",
-      "precio": 17900,
-      "imagen": "img/gofre-nutella.jpg",
-      "descripcion": "Gofre belga con Nutella®.",
+      "id": "mini-waffle-coffee-caramel",
+      "nombre": "Mini Waffle Coffee Caramel",
+      "categoria": "Waffles",
+      "subcategoria": "Mini waffles",
+      "precio": 15500,
+      "imagen": "",
+      "descripcion": "Con salsa de caramelo, salsa de chocolate, nueces, helado de Coffee Toffee y crema chantilly.",
       "alergenos": [
         "gluten",
         "leche",
         "huevo",
-        "nueces"
+        "nueces",
+        "maní"
       ]
     },
     {
-      "id": "gofre-especial",
-      "nombre": "Gofre Especial",
-      "categoria": "Gofres",
-      "subcategoria": "Gofres",
-      "precio": 18700,
-      "imagen": "img/gofre-especial.jpg",
-      "descripcion": "Con helado y crema chantilly. Escoge dos salsas: arequipe, chocolate, Nutella®, frutos del bosque.",
-      "alergenos": [
-        "gluten",
-        "leche",
-        "huevo"
-      ]
-    },
-    {
-      "id": "gofre-chocolate",
-      "nombre": "Gofre de Chocolate",
-      "categoria": "Gofres",
-      "subcategoria": "Gofres",
-      "precio": 14100,
-      "imagen": "img/gofre-chocolate.jpg",
-      "descripcion": "Gofre belga con salsa de chocolate.",
-      "alergenos": [
-        "gluten",
-        "leche",
-        "huevo"
-      ]
-    },
-    {
-      "id": "gofre-arequipe",
-      "nombre": "Gofre de Arequipe",
-      "categoria": "Gofres",
-      "subcategoria": "Gofres",
-      "precio": 14600,
-      "imagen": "img/gofre-arequipe.jpg",
-      "descripcion": "Gofre belga con arequipe.",
-      "alergenos": [
-        "gluten",
-        "leche",
-        "huevo"
-      ]
-    },
-    {
-      "id": "gofre-chocolate-blanco",
-      "nombre": "Gofre de Chocolate Blanco",
-      "categoria": "Gofres",
-      "subcategoria": "Gofres",
-      "precio": 14400,
-      "imagen": "img/gofre-chocolate-blanco.jpg",
-      "descripcion": "Gofre belga con chocolate blanco.",
-      "alergenos": [
-        "gluten",
-        "leche",
-        "huevo"
-      ]
-    },
-    {
-      "id": "gofre-caramelo",
-      "nombre": "Gofre de Caramelo",
-      "categoria": "Gofres",
-      "subcategoria": "Gofres",
-      "precio": 8400,
-      "imagen": "img/gofre-caramelo.jpg",
-      "descripcion": "Gofre belga con salsa de caramelo.",
-      "alergenos": [
-        "gluten",
-        "leche",
-        "huevo"
-      ]
-    },
-    {
-      "id": "gofre-frutos-del-bosque",
-      "nombre": "Gofre Frutos del Bosque",
-      "categoria": "Gofres",
-      "subcategoria": "Gofres",
-      "precio": 14700,
-      "imagen": "img/gofre-frutos-del-bosque.jpg",
-      "descripcion": "Gofre belga con salsa de frutos del bosque.",
-      "alergenos": [
-        "gluten",
-        "leche",
-        "huevo"
-      ]
-    },
-    {
-      "id": "gofre-mantequilla-syrup",
-      "nombre": "Gofre Mantequilla y Syrup",
-      "categoria": "Gofres",
-      "subcategoria": "Gofres",
-      "precio": 9900,
-      "imagen": "img/gofre-mantequilla-syrup.jpg",
-      "descripcion": "Gofre belga con mantequilla y syrup.",
+      "id": "mini-waffle-nataly",
+      "nombre": "Mini Waffle Nataly",
+      "categoria": "Waffles",
+      "subcategoria": "Mini waffles",
+      "precio": 15500,
+      "imagen": "",
+      "descripcion": "Tajadas de banano con salsa de arequipe, chocolate y crema chantilly.",
       "alergenos": [
         "gluten",
         "leche",
@@ -467,7 +606,7 @@
       "nombre": "Copa Limeña",
       "categoria": "Copas",
       "subcategoria": "Copas gourmet",
-      "precio": 16800,
+      "precio": 17600,
       "imagen": "img/copa-limena.jpg",
       "descripcion": "Helado de Vainilla con salsa de arequipe, frutos del bosque, merengue, copos de guanábana y crema chantilly.",
       "alergenos": [
@@ -476,11 +615,49 @@
       ]
     },
     {
+      "id": "copa-rochelle",
+      "nombre": "Copa Rochelle",
+      "categoria": "Copas",
+      "subcategoria": "Copas gourmet",
+      "precio": 15600,
+      "imagen": "",
+      "descripcion": "Helado de Choco Rochelle, con crujientes pedazos de avellana, crema chantilly y barquillo.",
+      "alergenos": [
+        "leche",
+        "gluten",
+        "nueces",
+        "maní"
+      ]
+    },
+    {
+      "id": "copa-lychees",
+      "nombre": "Copa Lychees",
+      "categoria": "Copas",
+      "subcategoria": "Copas gourmet",
+      "precio": 18800,
+      "imagen": "",
+      "descripcion": "Vegano. Fruta aromática del oriente con helado de Limón, mermelada de naranja y hierbabuena fresca. Pídela con o sin licor (indícalo en notas).",
+      "alergenos": []
+    },
+    {
+      "id": "tartin-de-limon",
+      "nombre": "Tartín de Limón",
+      "categoria": "Copas",
+      "subcategoria": "Copas gourmet",
+      "precio": 20900,
+      "imagen": "",
+      "descripcion": "Helado de Cheesecake con toques cítricos de limón, naranja y fresas, salsa de limón, crujientes de galleta y crema chantilly.",
+      "alergenos": [
+        "leche",
+        "gluten"
+      ]
+    },
+    {
       "id": "banana-split",
       "nombre": "Banana Split",
       "categoria": "Copas",
       "subcategoria": "Glasés deco",
-      "precio": 17500,
+      "precio": 18400,
       "imagen": "img/banana-split.jpg",
       "descripcion": "Helado de Vainilla, Fresa y Chocolate con crema chantilly, nueces, banano, salsa de chocolate y arequipe.",
       "alergenos": [
@@ -489,11 +666,38 @@
       ]
     },
     {
+      "id": "hawai",
+      "nombre": "Hawai",
+      "categoria": "Copas",
+      "subcategoria": "Glasés deco",
+      "precio": 11400,
+      "imagen": "",
+      "descripcion": "Toda la frescura de nuestros helados de Limón, Mora y Maracuyá con crema chantilly.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "fondue-crepes-waffles",
+      "nombre": "Fondue Crepes & Waffles",
+      "categoria": "Copas",
+      "subcategoria": "Amantes del chocolate",
+      "precio": 31400,
+      "imagen": "",
+      "descripcion": "Cinco sabores de helado: Chocolate, Vainilla, Arequipe, Fresa y Ron con Pasas, con brownie, banano, melocotón, fresas, galletas y salsa de chocolate caliente.",
+      "alergenos": [
+        "leche",
+        "gluten",
+        "huevo",
+        "licor"
+      ]
+    },
+    {
       "id": "tarta-chocolate-fudge",
       "nombre": "Tarta de Chocolate y Fudge",
       "categoria": "Copas",
       "subcategoria": "Amantes del chocolate",
-      "precio": 15500,
+      "precio": 16300,
       "imagen": "img/tarta-chocolate-fudge.jpg",
       "descripcion": "Helado de Chocolate y Coffee Toffee con fudge de chocolate, en base de almendras tostadas y crocante italiano.",
       "alergenos": [
@@ -503,13 +707,39 @@
       ]
     },
     {
+      "id": "crocantino-chocolate",
+      "nombre": "Crocantino de Chocolate",
+      "categoria": "Copas",
+      "subcategoria": "Amantes del chocolate",
+      "precio": 16700,
+      "imagen": "",
+      "descripcion": "Helado de Chocolate cubierto de crocantino italiano, salsa de chocolate y crema chantilly.",
+      "alergenos": [
+        "leche",
+        "nueces"
+      ]
+    },
+    {
       "id": "vainilla-hot-chocolate",
       "nombre": "Vainilla Hot Chocolate",
       "categoria": "Copas",
       "subcategoria": "Amantes del chocolate",
-      "precio": 14900,
+      "precio": 16200,
       "imagen": "img/vainilla-hot-chocolate.jpg",
       "descripcion": "Helado Old Style, almendras tostadas entre crema chantilly y chocolate caliente.",
+      "alergenos": [
+        "leche",
+        "nueces"
+      ]
+    },
+    {
+      "id": "almond-chocolate",
+      "nombre": "Almond Chocolate",
+      "categoria": "Copas",
+      "subcategoria": "Amantes del chocolate",
+      "precio": 12800,
+      "imagen": "",
+      "descripcion": "Helado de Chocolate con almendras tostadas combinándose entre salsa de chocolate y crema chantilly.",
       "alergenos": [
         "leche",
         "nueces"
@@ -520,7 +750,7 @@
       "nombre": "Tiramisú",
       "categoria": "Copas",
       "subcategoria": "Italianos",
-      "precio": 14900,
+      "precio": 15700,
       "imagen": "img/tiramisu.jpg",
       "descripcion": "Helado Old Style, bizcochuelo bañado con coñac y salsas inglesa, chocolate y café.",
       "alergenos": [
@@ -531,11 +761,41 @@
       ]
     },
     {
+      "id": "fontana-de-trevi",
+      "nombre": "Fontana de Trevi",
+      "categoria": "Copas",
+      "subcategoria": "Italianos",
+      "precio": 14900,
+      "imagen": "",
+      "descripcion": "Helados de Crocante, Chocolate, Coffee Toffee y Avellana, con almendras, crujiente mini cono y crema chantilly.",
+      "alergenos": [
+        "leche",
+        "gluten",
+        "nueces",
+        "maní"
+      ]
+    },
+    {
+      "id": "saint-honore",
+      "nombre": "Saint Honoré",
+      "categoria": "Copas",
+      "subcategoria": "Italianos",
+      "precio": 18800,
+      "imagen": "",
+      "descripcion": "Profiteroles con helado de Vainilla, sobre salsa de chocolate caliente, salsa inglesa, nueces y crema chantilly.",
+      "alergenos": [
+        "leche",
+        "gluten",
+        "huevo",
+        "nueces"
+      ]
+    },
+    {
       "id": "vesubio",
       "nombre": "Vesubio",
       "categoria": "Copas",
       "subcategoria": "Italianos",
-      "precio": 11900,
+      "precio": 12600,
       "imagen": "img/vesubio.jpg",
       "descripcion": "Helado de Fresa, Vainilla y Limón, bañado con salsa de uva y crema chantilly.",
       "alergenos": [
@@ -543,13 +803,41 @@
       ]
     },
     {
+      "id": "veneciana",
+      "nombre": "Veneciana",
+      "categoria": "Copas",
+      "subcategoria": "Italianos",
+      "precio": 13400,
+      "imagen": "",
+      "descripcion": "Helado Old Style entre licor de sabajón y chocolate, con almendras tostadas y crema chantilly.",
+      "alergenos": [
+        "leche",
+        "nueces",
+        "licor"
+      ]
+    },
+    {
+      "id": "tartufino-avellana",
+      "nombre": "Tartufino de Avellana",
+      "categoria": "Copas",
+      "subcategoria": "Italianos",
+      "precio": 16300,
+      "imagen": "",
+      "descripcion": "Canastilla de chocolate italiano con helado de Avellana (o tu sabor preferido), salsa de chocolate, salsa inglesa y crema chantilly.",
+      "alergenos": [
+        "leche",
+        "nueces",
+        "maní"
+      ]
+    },
+    {
       "id": "capricho-maracuya",
       "nombre": "Capricho de Maracuyá",
       "categoria": "Copas",
       "subcategoria": "Delizzia",
-      "precio": 15800,
+      "precio": 16600,
       "imagen": "img/capricho-maracuya.jpg",
-      "descripcion": "Helado de Yogurt de Maracuyá con coulis de maracuyá, fresas, melocotones y galleta de mantequilla.",
+      "descripcion": "Helado de Yogurt de Maracuyá con coulis de maracuyá, fresas, melocotones, galleta de mantequilla y galleta de encaje.",
       "alergenos": [
         "leche",
         "gluten"
@@ -560,7 +848,7 @@
       "nombre": "Tentación",
       "categoria": "Copas",
       "subcategoria": "Delizzia",
-      "precio": 16900,
+      "precio": 17900,
       "imagen": "img/tentacion.jpg",
       "descripcion": "Bizcochuelo con toque de licor, helado de Vainilla, Coffee Toffee y Chocolate, salsa de chocolate, nueces y chantilly.",
       "alergenos": [
@@ -577,7 +865,7 @@
       "nombre": "Festival",
       "categoria": "Copas",
       "subcategoria": "Delizzia",
-      "precio": 22900,
+      "precio": 24000,
       "imagen": "img/festival.jpg",
       "descripcion": "Bizcochuelo con helados de Mora, Fresa, Maracuyá, Limón y Vainilla, banano, fresas, salsa de uva y chantilly.",
       "alergenos": [
@@ -587,11 +875,26 @@
       ]
     },
     {
+      "id": "coffee-toffee",
+      "nombre": "Coffee Toffee",
+      "categoria": "Copas",
+      "subcategoria": "Delizzia",
+      "precio": 12500,
+      "imagen": "",
+      "descripcion": "Helado de Coffee Toffee con galleta de mantequilla, crema chantilly y toques de salsa de café y chocolate.",
+      "alergenos": [
+        "leche",
+        "gluten",
+        "nueces",
+        "maní"
+      ]
+    },
+    {
       "id": "filosofia-acaramelada",
       "nombre": "Filosofía Acaramelada",
       "categoria": "Copas",
       "subcategoria": "Delizzia",
-      "precio": 11900,
+      "precio": 12500,
       "imagen": "img/filosofia-acaramelada.jpg",
       "descripcion": "Helado de Vainilla en crocante de macadamias y almendras, banano y salsa de caramelo.",
       "alergenos": [
@@ -604,7 +907,7 @@
       "nombre": "Merengue Glazé",
       "categoria": "Copas",
       "subcategoria": "Delizzia",
-      "precio": 16800,
+      "precio": 17600,
       "imagen": "img/merengue-glaze.jpg",
       "descripcion": "Merengue y helado de Vainilla con salsa de chocolate caliente, nueces y crema chantilly.",
       "alergenos": [
@@ -618,7 +921,7 @@
       "nombre": "Copa Melocotón",
       "categoria": "Copas",
       "subcategoria": "Delizzia",
-      "precio": 15600,
+      "precio": 16400,
       "imagen": "img/copa-melocoton.jpg",
       "descripcion": "Helado de Vainilla y Yogurt de Maracuyá, melocotones, coulis de maracuyá, chantilly y galleta de encaje.",
       "alergenos": [
@@ -631,7 +934,7 @@
       "nombre": "Banana Royal",
       "categoria": "Copas",
       "subcategoria": "Copas y copas",
-      "precio": 14900,
+      "precio": 15600,
       "imagen": "img/banana-royal.jpg",
       "descripcion": "Helado de Vainilla y Chocolate con fresa, banano, chocolate caliente, galleta de encaje y chantilly.",
       "alergenos": [
@@ -644,7 +947,7 @@
       "nombre": "Suprema",
       "categoria": "Copas",
       "subcategoria": "Copas y copas",
-      "precio": 15800,
+      "precio": 16600,
       "imagen": "img/suprema.jpg",
       "descripcion": "Helado de Vainilla y banano entre chantilly, salsa de chocolate y arequipe, mini cono y nueces.",
       "alergenos": [
@@ -658,7 +961,7 @@
       "nombre": "Dama Blanca",
       "categoria": "Copas",
       "subcategoria": "Copas y copas",
-      "precio": 11900,
+      "precio": 12500,
       "imagen": "img/dama-blanca.jpg",
       "descripcion": "Helado de Vainilla y Chocolate con salsa de chocolate, nueces y crema chantilly.",
       "alergenos": [
@@ -667,12 +970,25 @@
       ]
     },
     {
+      "id": "copa-arequipe",
+      "nombre": "Copa Arequipe",
+      "categoria": "Copas",
+      "subcategoria": "Copas y copas",
+      "precio": 15600,
+      "imagen": "",
+      "descripcion": "Helado de Arequipe, tajaditas de banano, salsa de arequipe, galleta de mantequilla y crema chantilly.",
+      "alergenos": [
+        "leche",
+        "gluten"
+      ]
+    },
+    {
       "id": "alaska",
       "nombre": "Alaska",
       "categoria": "Copas",
       "subcategoria": "Copas y copas",
-      "precio": 15900,
-      "imagen": "img/alaska.jpg",
+      "precio": 16700,
+      "imagen": "",
       "descripcion": "Profiterol con salsa inglesa, helado de Vainilla y Mora, salsa de uva y chantilly.",
       "alergenos": [
         "leche",
@@ -685,7 +1001,7 @@
       "nombre": "Copa Brownie",
       "categoria": "Copas",
       "subcategoria": "Copas y copas",
-      "precio": 12900,
+      "precio": 14200,
       "imagen": "img/brownie.jpg",
       "descripcion": "Helado de Vainilla con trozos de brownie, salsa de caramelo y chocolate.",
       "alergenos": [
@@ -699,7 +1015,7 @@
       "nombre": "Dulce Encanto",
       "categoria": "Copas",
       "subcategoria": "Copas y copas",
-      "precio": 15800,
+      "precio": 16600,
       "imagen": "img/dulce-encanto.jpg",
       "descripcion": "Bizcochuelo en salsa inglesa y arequipe, helado Cocado, tartufino de chocolate y galleta de encaje.",
       "alergenos": [
@@ -709,11 +1025,23 @@
       ]
     },
     {
+      "id": "copa-caramel",
+      "nombre": "Copa Caramel",
+      "categoria": "Copas",
+      "subcategoria": "Copas y copas",
+      "precio": 12800,
+      "imagen": "",
+      "descripcion": "Helado de Vainilla, tajadas de banano, salsa de caramelo y crema chantilly.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
       "id": "helado-samy",
       "nombre": "Samy",
       "categoria": "Helados",
       "subcategoria": "Helados infantiles",
-      "precio": 10200,
+      "precio": 10700,
       "imagen": "img/helado-samy.jpg",
       "descripcion": "Pingüino con helado de Vainilla.",
       "alergenos": [
@@ -725,80 +1053,57 @@
       "nombre": "Piggy",
       "categoria": "Helados",
       "subcategoria": "Helados infantiles",
-      "precio": 10200,
+      "precio": 10700,
       "imagen": "img/helado-piggy.jpg",
-      "descripcion": "Con helado de Chicle.",
+      "descripcion": "Cerdito con helado de Chicle.",
       "alergenos": [
         "leche"
       ]
     },
     {
-      "id": "helado-lulada-470",
-      "nombre": "Lulada 470 ml",
+      "id": "helado-rodolfo",
+      "nombre": "Rodolfo",
       "categoria": "Helados",
-      "subcategoria": "Helados de temporada (470 ml)",
-      "precio": 20500,
-      "imagen": "img/helado-lulada-470.jpg",
-      "descripcion": "Helado de Lulo en agua.",
-      "alergenos": []
-    },
-    {
-      "id": "helado-yogurt-guayaba-470",
-      "nombre": "Yogurt de Guayaba 470 ml",
-      "categoria": "Helados",
-      "subcategoria": "Helados de temporada (470 ml)",
-      "precio": 22000,
-      "imagen": "img/helado-yogurt-guayaba-470.jpg",
-      "descripcion": "Helado de Yogurt con vetas de guayaba.",
+      "subcategoria": "Helados infantiles",
+      "precio": 10700,
+      "imagen": "",
+      "descripcion": "Reno con helado de Arequipe.",
       "alergenos": [
         "leche"
       ]
     },
     {
-      "id": "helado-vainilla-chocoalmond-470",
-      "nombre": "Vainilla Chocoalmond 470 ml",
+      "id": "helado-gummy",
+      "nombre": "Gummy",
       "categoria": "Helados",
-      "subcategoria": "Helados de temporada (470 ml)",
-      "precio": 24000,
-      "imagen": "img/helado-vainilla-chocoalmond-470.jpg",
-      "descripcion": "Helado de Vainilla con almendras tostadas y fudge de chocolate.",
-      "alergenos": [
-        "leche",
-        "nueces"
-      ]
-    },
-    {
-      "id": "helado-yogurt-griego-amarenas-470",
-      "nombre": "Yogurt Griego con Amarenas 470 ml",
-      "categoria": "Helados",
-      "subcategoria": "Helados de temporada (470 ml)",
-      "precio": 26000,
-      "imagen": "img/helado-yogurt-griego-amarenas-470.jpg",
-      "descripcion": "Helado de Yogurt Griego con cerezas amarenas italianas.",
+      "subcategoria": "Helados infantiles",
+      "precio": 12100,
+      "imagen": "",
+      "descripcion": "Helado de Chicle, crema chantilly y miniaturas.",
       "alergenos": [
         "leche"
       ]
     },
     {
-      "id": "helado-maracuya-stracciatella-470",
-      "nombre": "Maracuyá Stracciatella 470 ml",
+      "id": "helado-snowman",
+      "nombre": "Snowman",
       "categoria": "Helados",
-      "subcategoria": "Helados de temporada (470 ml)",
-      "precio": 28500,
-      "imagen": "img/helado-maracuya-stracciatella-470.jpg",
-      "descripcion": "Helado de Maracuyá en agua con trozos de chocolate oscuro y vetas de maracuyá.",
+      "subcategoria": "Helados infantiles",
+      "precio": 12500,
+      "imagen": "",
+      "descripcion": "Helado de Arequipe con salsa de arequipe y crema chantilly.",
       "alergenos": [
         "leche"
       ]
     },
     {
-      "id": "helado-dulce-de-leche-470",
-      "nombre": "Dulce de Leche 470 ml",
+      "id": "helado-payaso",
+      "nombre": "Payaso",
       "categoria": "Helados",
-      "subcategoria": "Helados de temporada (470 ml)",
-      "precio": 39000,
-      "imagen": "img/helado-dulce-de-leche-470.jpg",
-      "descripcion": "Helado de Dulce de Leche argentino con stracciatella.",
+      "subcategoria": "Helados infantiles",
+      "precio": 12100,
+      "imagen": "",
+      "descripcion": "Alegría con helado de Chocolate y miniaturas sobre crema chantilly.",
       "alergenos": [
         "leche"
       ]
@@ -808,7 +1113,7 @@
       "nombre": "Jugo de Mora",
       "categoria": "Bebidas",
       "subcategoria": "Jugos",
-      "precio": 7900,
+      "precio": 9400,
       "imagen": "img/jugo-mora.jpg",
       "descripcion": "Jugo natural.",
       "alergenos": []
@@ -818,7 +1123,7 @@
       "nombre": "Jugo de Mango",
       "categoria": "Bebidas",
       "subcategoria": "Jugos",
-      "precio": 8200,
+      "precio": 9400,
       "imagen": "img/jugo-mango.jpg",
       "descripcion": "Jugo natural.",
       "alergenos": []
@@ -828,7 +1133,7 @@
       "nombre": "Jugo de Mandarina",
       "categoria": "Bebidas",
       "subcategoria": "Jugos",
-      "precio": 10200,
+      "precio": 10700,
       "imagen": "img/jugo-mandarina.jpg",
       "descripcion": "Jugo natural.",
       "alergenos": []
@@ -838,7 +1143,7 @@
       "nombre": "Jugo de Fresa",
       "categoria": "Bebidas",
       "subcategoria": "Jugos",
-      "precio": 8300,
+      "precio": 10200,
       "imagen": "img/jugo-fresa.jpg",
       "descripcion": "Jugo natural.",
       "alergenos": []
@@ -848,7 +1153,7 @@
       "nombre": "Jugo de Guanábana",
       "categoria": "Bebidas",
       "subcategoria": "Jugos",
-      "precio": 8500,
+      "precio": 10200,
       "imagen": "img/jugo-guanabana.jpg",
       "descripcion": "Jugo natural en leche.",
       "alergenos": [
@@ -860,7 +1165,7 @@
       "nombre": "Jugo de Feijoa",
       "categoria": "Bebidas",
       "subcategoria": "Jugos",
-      "precio": 7900,
+      "precio": 8300,
       "imagen": "img/jugo-feijoa.jpg",
       "descripcion": "Jugo natural.",
       "alergenos": []
@@ -870,7 +1175,7 @@
       "nombre": "Jugo de Durazno",
       "categoria": "Bebidas",
       "subcategoria": "Jugos",
-      "precio": 8900,
+      "precio": 9900,
       "imagen": "img/jugo-durazno.jpg",
       "descripcion": "Jugo natural.",
       "alergenos": []
@@ -880,9 +1185,19 @@
       "nombre": "Jugo de Frambuesa",
       "categoria": "Bebidas",
       "subcategoria": "Jugos",
-      "precio": 10500,
+      "precio": 10900,
       "imagen": "img/jugo-frambuesa.jpg",
       "descripcion": "Jugo natural.",
+      "alergenos": []
+    },
+    {
+      "id": "jugo-exotico",
+      "nombre": "Jugo Exótico",
+      "categoria": "Bebidas",
+      "subcategoria": "Jugos",
+      "precio": 10500,
+      "imagen": "",
+      "descripcion": "Uchuva y gulupa.",
       "alergenos": []
     },
     {
@@ -890,7 +1205,7 @@
       "nombre": "Limonada Natural",
       "categoria": "Bebidas",
       "subcategoria": "Limonadas",
-      "precio": 6900,
+      "precio": 8500,
       "imagen": "img/limonada-natural.jpg",
       "descripcion": "La clásica.",
       "alergenos": []
@@ -900,8 +1215,8 @@
       "nombre": "Limonada de Limón Mandarino",
       "categoria": "Bebidas",
       "subcategoria": "Limonadas",
-      "precio": 7900,
-      "imagen": "img/limonada-limon-mandarino.jpg",
+      "precio": 8900,
+      "imagen": "",
       "descripcion": "Con limón mandarino.",
       "alergenos": []
     },
@@ -910,7 +1225,7 @@
       "nombre": "Limonada de Hierbabuena",
       "categoria": "Bebidas",
       "subcategoria": "Limonadas",
-      "precio": 8300,
+      "precio": 8900,
       "imagen": "img/limonada-hierbabuena.jpg",
       "descripcion": "Refrescante limonada con hierbabuena.",
       "alergenos": []
@@ -920,7 +1235,7 @@
       "nombre": "Limonada de Mango Biche",
       "categoria": "Bebidas",
       "subcategoria": "Limonadas",
-      "precio": 9600,
+      "precio": 10500,
       "imagen": "img/limonada-mango-biche.jpg",
       "descripcion": "Limonada con mango biche.",
       "alergenos": []
@@ -930,7 +1245,7 @@
       "nombre": "Limonada de Coco",
       "categoria": "Bebidas",
       "subcategoria": "Limonadas",
-      "precio": 11600,
+      "precio": 12200,
       "imagen": "img/limonada-coco.jpg",
       "descripcion": "Cremosa limonada de coco.",
       "alergenos": [
@@ -942,9 +1257,19 @@
       "nombre": "Batido Piña, Jengibre y Hierbabuena",
       "categoria": "Bebidas",
       "subcategoria": "Batidos",
-      "precio": 9900,
+      "precio": 10500,
       "imagen": "img/batido-pina-jengibre.jpg",
       "descripcion": "Batido de piña, jengibre y hierbabuena.",
+      "alergenos": []
+    },
+    {
+      "id": "batido-un-mundo-en-rojos",
+      "nombre": "Batido Un Mundo en Rojos",
+      "categoria": "Bebidas",
+      "subcategoria": "Batidos",
+      "precio": 12500,
+      "imagen": "",
+      "descripcion": "Mora, fresa, arándanos y frambuesa.",
       "alergenos": []
     },
     {
@@ -952,7 +1277,7 @@
       "nombre": "Batido Alegría",
       "categoria": "Bebidas",
       "subcategoria": "Batidos",
-      "precio": 11200,
+      "precio": 11800,
       "imagen": "img/batido-alegria.jpg",
       "descripcion": "Mango, maracuyá y piña.",
       "alergenos": []
@@ -962,9 +1287,391 @@
       "nombre": "Batido Bienestar",
       "categoria": "Bebidas",
       "subcategoria": "Batidos",
-      "precio": 11200,
+      "precio": 11800,
       "imagen": "img/batido-bienestar.jpg",
-      "descripcion": "Frutos verdes con manzana, pera, feijoa y hierbabuena.",
+      "descripcion": "De frutos verdes con manzana, pera, feijoa y hierbabuena.",
+      "alergenos": []
+    },
+    {
+      "id": "batido-elixir",
+      "nombre": "Batido Elixir",
+      "categoria": "Bebidas",
+      "subcategoria": "Batidos",
+      "precio": 14200,
+      "imagen": "",
+      "descripcion": "Guanábana y lychee.",
+      "alergenos": []
+    },
+    {
+      "id": "malteada",
+      "nombre": "Malteada",
+      "categoria": "Bebidas",
+      "subcategoria": "Batidos",
+      "precio": 16600,
+      "imagen": "",
+      "descripcion": "Elige el sabor del helado de tu gusto (anótalo en notas).",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "soda-mandarina-limon",
+      "nombre": "Soda de Mandarina y Limón Mandarino",
+      "categoria": "Bebidas",
+      "subcategoria": "Sodas artesanales",
+      "precio": 10300,
+      "imagen": "",
+      "descripcion": "Soda artesanal de mandarina y limón mandarino.",
+      "alergenos": []
+    },
+    {
+      "id": "soda-jengibre-miel",
+      "nombre": "Soda de Jengibre y Miel",
+      "categoria": "Bebidas",
+      "subcategoria": "Sodas artesanales",
+      "precio": 10300,
+      "imagen": "",
+      "descripcion": "Soda artesanal de jengibre y miel de Montes de María.",
+      "alergenos": []
+    },
+    {
+      "id": "soda-frambuesa-hierbabuena",
+      "nombre": "Soda de Frambuesa y Hierbabuena",
+      "categoria": "Bebidas",
+      "subcategoria": "Sodas artesanales",
+      "precio": 11300,
+      "imagen": "",
+      "descripcion": "Soda artesanal de frambuesa y hierbabuena.",
+      "alergenos": []
+    },
+    {
+      "id": "soda-fresco-lulo",
+      "nombre": "Un Fresco de Lulo",
+      "categoria": "Bebidas",
+      "subcategoria": "Sodas artesanales",
+      "precio": 9200,
+      "imagen": "",
+      "descripcion": "Soda artesanal de lulo con sus pedacitos y burbujas.",
+      "alergenos": []
+    },
+    {
+      "id": "cafe-americano",
+      "nombre": "Americano",
+      "categoria": "Bebidas",
+      "subcategoria": "Café",
+      "precio": 6500,
+      "imagen": "",
+      "descripcion": "Café 100% colombiano origen Huila. Opción con leche de almendras (indícalo en notas).",
+      "alergenos": []
+    },
+    {
+      "id": "cafe-espresso",
+      "nombre": "Espresso",
+      "categoria": "Bebidas",
+      "subcategoria": "Café",
+      "precio": 5900,
+      "imagen": "",
+      "descripcion": "Café 100% colombiano origen Huila.",
+      "alergenos": []
+    },
+    {
+      "id": "cafe-macchiato",
+      "nombre": "Macchiato",
+      "categoria": "Bebidas",
+      "subcategoria": "Café",
+      "precio": 5900,
+      "imagen": "",
+      "descripcion": "Espresso con una ligera capa de leche espumosa.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "cafe-affogato",
+      "nombre": "Affogato",
+      "categoria": "Bebidas",
+      "subcategoria": "Café",
+      "precio": 9300,
+      "imagen": "",
+      "descripcion": "Espresso con tu sabor de helado favorito (indícalo en notas).",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "cafe-latte",
+      "nombre": "Latte",
+      "categoria": "Bebidas",
+      "subcategoria": "Café",
+      "precio": 8600,
+      "imagen": "",
+      "descripcion": "Café latte. Opción con leche de almendras (indícalo en notas).",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "cafe-cappuccino",
+      "nombre": "Cappuccino",
+      "categoria": "Bebidas",
+      "subcategoria": "Café",
+      "precio": 7200,
+      "imagen": "",
+      "descripcion": "Cappuccino clásico. Opción con leche de almendras (indícalo en notas).",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "cafe-appassionato",
+      "nombre": "Appassionato",
+      "categoria": "Bebidas",
+      "subcategoria": "Café",
+      "precio": 11400,
+      "imagen": "",
+      "descripcion": "Cappuccino doble con stick de chocolate.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "iced-latte",
+      "nombre": "Iced Latte",
+      "categoria": "Bebidas",
+      "subcategoria": "Café frío",
+      "precio": 10400,
+      "imagen": "",
+      "descripcion": "Nuestro tradicional Latte frío.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "iced-moka-latte",
+      "nombre": "Iced Moka Latte",
+      "categoria": "Bebidas",
+      "subcategoria": "Café frío",
+      "precio": 12500,
+      "imagen": "",
+      "descripcion": "Espresso con leche, salsa de chocolate y hielo.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "iced-vainilla-latte",
+      "nombre": "Iced Vainilla Latte",
+      "categoria": "Bebidas",
+      "subcategoria": "Café frío",
+      "precio": 11400,
+      "imagen": "",
+      "descripcion": "Espresso con leche, un toque de vainilla y hielo.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "iced-caramel-latte",
+      "nombre": "Iced Caramel Latte",
+      "categoria": "Bebidas",
+      "subcategoria": "Café frío",
+      "precio": 12500,
+      "imagen": "",
+      "descripcion": "Espresso con leche, salsa de caramelo y hielo.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "moka-moka",
+      "nombre": "Moka Moka",
+      "categoria": "Bebidas",
+      "subcategoria": "Café frío",
+      "precio": 16900,
+      "imagen": "",
+      "descripcion": "Mezcla de café granizado con chocolate y crema chantilly.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "frozen-caramelo",
+      "nombre": "Frozen Caramelo",
+      "categoria": "Bebidas",
+      "subcategoria": "Café frío",
+      "precio": 16900,
+      "imagen": "",
+      "descripcion": "Mezcla de café granizado con caramelo y crema chantilly.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "frozen-cappuccino",
+      "nombre": "Frozen Cappuccino",
+      "categoria": "Bebidas",
+      "subcategoria": "Café frío",
+      "precio": 16300,
+      "imagen": "",
+      "descripcion": "Mezcla de café granizado y crema chantilly.",
+      "alergenos": [
+        "leche",
+        "nueces",
+        "maní"
+      ]
+    },
+    {
+      "id": "fresco-de-te",
+      "nombre": "Un Fresco de Té",
+      "categoria": "Bebidas",
+      "subcategoria": "Té y aromática",
+      "precio": 8200,
+      "imagen": "",
+      "descripcion": "Con té Matcha Lulo, lychees y limonaria.",
+      "alergenos": []
+    },
+    {
+      "id": "fresco-de-frutos",
+      "nombre": "Un Fresco de Frutos",
+      "categoria": "Bebidas",
+      "subcategoria": "Té y aromática",
+      "precio": 8200,
+      "imagen": "",
+      "descripcion": "Con un toque de limón.",
+      "alergenos": []
+    },
+    {
+      "id": "aromatica-frutos-rojos",
+      "nombre": "Aromática de Frutos Rojos",
+      "categoria": "Bebidas",
+      "subcategoria": "Té y aromática",
+      "precio": 5200,
+      "imagen": "",
+      "descripcion": "Infusión caliente de frutos rojos.",
+      "alergenos": []
+    },
+    {
+      "id": "aromatica-hierbabuena",
+      "nombre": "Aromática de Hierbabuena",
+      "categoria": "Bebidas",
+      "subcategoria": "Té y aromática",
+      "precio": 4000,
+      "imagen": "",
+      "descripcion": "Infusión caliente de hierbabuena.",
+      "alergenos": []
+    },
+    {
+      "id": "te-premium-colombiano",
+      "nombre": "Té Premium Colombiano",
+      "categoria": "Bebidas",
+      "subcategoria": "Té y aromática",
+      "precio": 6900,
+      "imagen": "",
+      "descripcion": "Té premium colombiano.",
+      "alergenos": []
+    },
+    {
+      "id": "te-chai",
+      "nombre": "Té Chai",
+      "categoria": "Bebidas",
+      "subcategoria": "Té y aromática",
+      "precio": 7800,
+      "imagen": "",
+      "descripcion": "Bebida de la India con aromáticos sabores que proporcionan bienestar.",
+      "alergenos": []
+    },
+    {
+      "id": "iced-chai-latte",
+      "nombre": "Iced Chai Latte",
+      "categoria": "Bebidas",
+      "subcategoria": "Té y aromática",
+      "precio": 11400,
+      "imagen": "",
+      "descripcion": "Té chai latte frío con hielo.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "matcha-latte",
+      "nombre": "Matcha Latte",
+      "categoria": "Bebidas",
+      "subcategoria": "Té y aromática",
+      "precio": 14600,
+      "imagen": "",
+      "descripcion": "Bebida de té verde japonés rica en antioxidantes. Opción con leche de almendras (indícalo en notas).",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "iced-matcha-latte",
+      "nombre": "Iced Matcha Latte",
+      "categoria": "Bebidas",
+      "subcategoria": "Té y aromática",
+      "precio": 16700,
+      "imagen": "",
+      "descripcion": "Té matcha con leche y hielo.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "hot-chocolate-marshmallow",
+      "nombre": "Hot Chocolate Marshmallow",
+      "categoria": "Bebidas",
+      "subcategoria": "Chocolates",
+      "precio": 12200,
+      "imagen": "",
+      "descripcion": "Chocolate caliente con marshmallows.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "french-chocolate",
+      "nombre": "French Chocolate",
+      "categoria": "Bebidas",
+      "subcategoria": "Chocolates",
+      "precio": 11100,
+      "imagen": "",
+      "descripcion": "Chocolate caliente estilo francés.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "milo",
+      "nombre": "Milo®",
+      "categoria": "Bebidas",
+      "subcategoria": "Chocolates",
+      "precio": 9500,
+      "imagen": "",
+      "descripcion": "Bebida fría o caliente (indícalo en notas). Opción con leche de almendras.",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "chocolatada",
+      "nombre": "Chocolatada",
+      "categoria": "Bebidas",
+      "subcategoria": "Chocolates",
+      "precio": 10500,
+      "imagen": "",
+      "descripcion": "Con chocolate origen Colombia 70%. Opción con leche de almendras (indícalo en notas).",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
+      "id": "agua-siembra",
+      "nombre": "Agua Siembra®",
+      "categoria": "Bebidas",
+      "subcategoria": "Otras bebidas",
+      "precio": 7900,
+      "imagen": "",
+      "descripcion": "Con o sin gas (indícalo en notas).",
       "alergenos": []
     },
     {
@@ -972,7 +1679,7 @@
       "nombre": "Agua Manantial®",
       "categoria": "Bebidas",
       "subcategoria": "Otras bebidas",
-      "precio": 7500,
+      "precio": 7900,
       "imagen": "img/agua-manantial.jpg",
       "descripcion": "Agua sin gas.",
       "alergenos": []
@@ -982,28 +1689,63 @@
       "nombre": "Agua Manantial® con Gas",
       "categoria": "Bebidas",
       "subcategoria": "Otras bebidas",
-      "precio": 7200,
+      "precio": 7600,
       "imagen": "img/agua-manantial-gas.jpg",
       "descripcion": "Agua con gas.",
       "alergenos": []
     },
     {
       "id": "gaseosa",
-      "nombre": "Gaseosa",
+      "nombre": "Gaseosas",
       "categoria": "Bebidas",
       "subcategoria": "Otras bebidas",
-      "precio": 6500,
+      "precio": 6800,
       "imagen": "img/gaseosa.jpg",
       "descripcion": "Coca-Cola® original, Coca-Cola® zero, Sprite® o Kola Román® (indícalo en notas).",
       "alergenos": []
+    },
+    {
+      "id": "schweppes",
+      "nombre": "Schweppes® Ginger o Soda",
+      "categoria": "Bebidas",
+      "subcategoria": "Otras bebidas",
+      "precio": 7200,
+      "imagen": "",
+      "descripcion": "Ginger o Soda (indícalo en notas).",
+      "alergenos": []
+    },
+    {
+      "id": "cerveza-coronita",
+      "nombre": "Coronita",
+      "categoria": "Bebidas",
+      "subcategoria": "Cervezas (+18)",
+      "precio": 10400,
+      "imagen": "",
+      "descripcion": "Solo mayores de edad.",
+      "alergenos": [
+        "gluten",
+        "alcohol"
+      ]
+    },
+    {
+      "id": "cerveza-corona-cero",
+      "nombre": "Corona Cero",
+      "categoria": "Bebidas",
+      "subcategoria": "Cervezas (+18)",
+      "precio": 14500,
+      "imagen": "",
+      "descripcion": "Cerveza sin alcohol.",
+      "alergenos": [
+        "gluten"
+      ]
     },
     {
       "id": "cerveza-club-colombia",
       "nombre": "Cerveza Club Colombia",
       "categoria": "Bebidas",
       "subcategoria": "Cervezas (+18)",
-      "precio": 10900,
-      "imagen": "img/cerveza-club-colombia.jpg",
+      "precio": 11400,
+      "imagen": "",
       "descripcion": "Solo mayores de edad.",
       "alergenos": [
         "gluten",
@@ -1015,11 +1757,122 @@
       "nombre": "Cerveza Stella Artois",
       "categoria": "Bebidas",
       "subcategoria": "Cervezas (+18)",
-      "precio": 13300,
-      "imagen": "img/cerveza-stella-artois.jpg",
+      "precio": 14200,
+      "imagen": "",
       "descripcion": "Solo mayores de edad.",
       "alergenos": [
         "gluten",
+        "alcohol"
+      ]
+    },
+    {
+      "id": "cerveza-heineken",
+      "nombre": "Heineken",
+      "categoria": "Bebidas",
+      "subcategoria": "Cervezas (+18)",
+      "precio": 13900,
+      "imagen": "",
+      "descripcion": "Solo mayores de edad.",
+      "alergenos": [
+        "gluten",
+        "alcohol"
+      ]
+    },
+    {
+      "id": "cerveza-cajica-miel",
+      "nombre": "Cajicá Miel",
+      "categoria": "Bebidas",
+      "subcategoria": "Cervezas (+18)",
+      "precio": 15900,
+      "imagen": "",
+      "descripcion": "Solo mayores de edad.",
+      "alergenos": [
+        "gluten",
+        "alcohol"
+      ]
+    },
+    {
+      "id": "cerveza-trece-pesos-ipa",
+      "nombre": "Trece Pesos IPA",
+      "categoria": "Bebidas",
+      "subcategoria": "Cervezas (+18)",
+      "precio": 18100,
+      "imagen": "",
+      "descripcion": "Cerveza tipo IPA (India Pale Ale). Origen: Colombia. Solo mayores de edad.",
+      "alergenos": [
+        "gluten",
+        "alcohol"
+      ]
+    },
+    {
+      "id": "vino-caliente-copa",
+      "nombre": "Vino Caliente (Copa)",
+      "categoria": "Bebidas",
+      "subcategoria": "Vinos (+18)",
+      "precio": 22900,
+      "imagen": "",
+      "descripcion": "Solo mayores de edad.",
+      "alergenos": [
+        "alcohol"
+      ]
+    },
+    {
+      "id": "tinto-de-verano-copa",
+      "nombre": "Tinto de Verano (Copa)",
+      "categoria": "Bebidas",
+      "subcategoria": "Vinos (+18)",
+      "precio": 24400,
+      "imagen": "",
+      "descripcion": "Solo mayores de edad.",
+      "alergenos": [
+        "alcohol"
+      ]
+    },
+    {
+      "id": "blanco-de-verano-copa",
+      "nombre": "Blanco de Verano (Copa)",
+      "categoria": "Bebidas",
+      "subcategoria": "Vinos (+18)",
+      "precio": 26000,
+      "imagen": "",
+      "descripcion": "Solo mayores de edad.",
+      "alergenos": [
+        "alcohol"
+      ]
+    },
+    {
+      "id": "vino-amoretinto-tinto-copa",
+      "nombre": "Vino AMORETINTO Tinto (Copa)",
+      "categoria": "Bebidas",
+      "subcategoria": "Vinos (+18)",
+      "precio": 31000,
+      "imagen": "",
+      "descripcion": "Cepa: Merlot | Origen: Chile. Solo mayores de edad.",
+      "alergenos": [
+        "alcohol"
+      ]
+    },
+    {
+      "id": "vino-amoretinto-blanco-copa",
+      "nombre": "Vino AMORETINTO Blanco (Copa)",
+      "categoria": "Bebidas",
+      "subcategoria": "Vinos (+18)",
+      "precio": 31000,
+      "imagen": "",
+      "descripcion": "Cepa: Gewürztraminer | Origen: Chile. Solo mayores de edad.",
+      "alergenos": [
+        "alcohol"
+      ]
+    },
+    {
+      "id": "prosecco-copa",
+      "nombre": "Prosecco (Copa)",
+      "categoria": "Bebidas",
+      "subcategoria": "Vinos (+18)",
+      "precio": 33400,
+      "imagen": "",
+      "descripcion": "Vino espumante. Cepa: Glera | Origen: Italia. Solo mayores de edad.",
+      "alergenos": [
         "alcohol"
       ]
     }

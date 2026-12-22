@@ -16,7 +16,7 @@ const MENU_URL = "menu.json";
 
 /* ------------------------------------------------------------------------ */
 
-const CATEGORIAS = ["Crepes", "Waffles", "Gofres", "Copas", "Helados", "Bebidas"];
+const CATEGORIAS = ["Crepes", "Waffles", "Copas", "Helados", "Bebidas"];
 const ESTILO = {
   Crepes:  { emoji: "🥞", ph: "linear-gradient(135deg,#8a5a3c,#43281b)" },
   Waffles: { emoji: "🧇", ph: "linear-gradient(135deg,#b07a3f,#5b3a1f)" },
@@ -25,7 +25,18 @@ const ESTILO = {
   Helados: { emoji: "🍦", ph: "linear-gradient(135deg,#c08d7a,#5a3a30)" },
   Bebidas: { emoji: "🥤", ph: "linear-gradient(135deg,#c9893a,#6a3f1c)" },
 };
-const EMOJI_SUB = { Jugos: "🧃", Limonadas: "🍋", Batidos: "🥤", "Cervezas (+18)": "🍺" };
+const EMOJI_SUB = {
+  Jugos: "🧃",
+  Limonadas: "🍋",
+  Batidos: "🥤",
+  "Sodas artesanales": "🫧",
+  Café: "☕",
+  "Café frío": "🧊",
+  "Té y aromática": "🍵",
+  Chocolates: "🍫",
+  "Cervezas (+18)": "🍺",
+  "Vinos (+18)": "🍷",
+};
 const LS_SEL = "combo-cumple:seleccion";
 const LS_DRAFT = "combo-cumple:borrador";
 const LS_ENVIADOS = "combo-cumple:enviados";
