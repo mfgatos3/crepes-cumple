@@ -39,7 +39,11 @@
         </label>
         <label class="field">
           <span>Notas o alergias <small>(opcional)</small></span>
-          <input id="notas-main" maxlength="300" placeholder="Ej: sin nueces, salsa de arequipe, Coca-Cola Zero…">
+          <input id="notas-main" maxlength="300" placeholder="Ej: sabor de la bola de helado, sin nueces, salsa, Coca-Cola Zero…">
+        </label>
+        <label class="field" id="flavor-field-main" hidden>
+          <span>🍦 Sabor de tu bola de helado <em>*</em></span>
+          <input id="sabor-helado-main" maxlength="100" placeholder="Ej: Arequipe, Vainilla, Chocolate, Mora…">
         </label>
       </div>
     </div>
@@ -60,7 +64,7 @@
 
   <footer class="foot">
     Imágenes ilustrativas, sujeto a disponibilidad en el restaurante.<br>
-    Si tienes alergias o quieres especificar una salsa/sabor, anótalo arriba o al confirmar.
+    Si tienes alergias o quieres especificar una salsa o el sabor de tu bola de helado, anótalo arriba o al confirmar.
   </footer>
 
   <!-- Bandeja inferior con el combo seleccionado (sin precios) -->
@@ -97,9 +101,14 @@
         <input id="nombre" name="nombre" maxlength="60" autocomplete="name" required placeholder="Ej: Mateo Gómez">
         <small class="field__err" id="nombre-err" hidden>Escribe tu nombre para saber quién pidió este combo.</small>
       </label>
+      <label class="field" id="flavor-field" hidden>
+        <span>🍦 ¿Qué sabor de bola de helado quieres? <em>*</em></span>
+        <input id="sabor-helado" name="sabor_helado" maxlength="100" placeholder="Ej: Arequipe, Vainilla, Chocolate, Mora…">
+        <small class="field__err" id="sabor-err" hidden>Escribe el sabor de tu bola de helado (o indícalo en comentarios).</small>
+      </label>
       <label class="field">
         <span>Notas / alergias <small>(opcional)</small></span>
-        <textarea id="notas" name="notas" maxlength="300" rows="2" placeholder="Ej: sin nueces, salsa de arequipe, Coca-Cola Zero…"></textarea>
+        <textarea id="notas" name="notas" maxlength="300" rows="2" placeholder="Ej: sabor de la bola de helado, sin nueces, salsa, Coca-Cola Zero…"></textarea>
       </label>
       <p class="form-error" id="form-error" hidden></p>
       <button class="btn btn--primary" id="btn-enviar" type="submit">Confirmar y enviar</button>

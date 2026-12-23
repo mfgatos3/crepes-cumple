@@ -86,6 +86,10 @@ async function init() {
     const d = JSON.parse(localStorage.getItem(LS_DRAFT) || "{}");
     if (d.nombre) $("#nombre-main").value = d.nombre;
     if (d.notas) $("#notas-main").value = d.notas;
+    if (d.saborHelado) {
+      $("#sabor-helado-main").value = d.saborHelado;
+      $("#sabor-helado").value = d.saborHelado;
+    }
   } catch {}
 
   renderChips();
@@ -325,6 +329,10 @@ function update() {
   else msg = "Elige 1 postre y 1 bebida";
   $("#budget-msg").textContent = msg;
 
+  const esBola = state.sel.postre === "bola-de-helado";
+  const flavorMain = $("#flavor-field-main");
+  if (flavorMain) flavorMain.hidden = !esBola;
+
   const btn = $("#btn-continuar");
   btn.disabled = !listo;
   btn.textContent = listo ? "Enviar pedido →" : "Enviar pedido";
@@ -334,7 +342,11 @@ function update() {
 function saveDraft() {
   localStorage.setItem(
     LS_DRAFT,
-    JSON.stringify({ nombre: $("#nombre-main").value, notas: $("#notas-main").value })
+    JSON.stringify({
+      nombre: $("#nombre-main").value,
+      notas: $("#notas-main").value,
+      saborHelado: $("#sabor-helado-main").value,
+    })
   );
 }
 
@@ -379,6 +391,18 @@ function bindUI() {
   });
   $("#notas").addEventListener("input", () => {
     $("#notas-main").value = $("#notas").value;
+    $("#sabor-helado").closest(".field").classList.remove("is-invalid");
+    $("#sabor-err").hidden = true;
+    saveDraft();
+  });
+  $("#sabor-helado-main").addEventListener("input", () => {
+    $("#sabor-helado").value = $("#sabor-helado-main").value;
+    saveDraft();
+  });
+  $("#sabor-helado").addEventListener("input", () => {
+    $("#sabor-helado-main").value = $("#sabor-helado").value;
+    $("#sabor-helado").closest(".field").classList.remove("is-invalid");
+    $("#sabor-err").hidden = true;
     saveDraft();
   });
 
@@ -407,6 +431,9 @@ function bindUI() {
   $("#btn-ok").addEventListener("click", () => $("#dlg").close());
   $("#btn-otro").addEventListener("click", () => {
     $("#dlg").close();
+    $("#search").value = "";
+    state.q = "";
+    setFiltro("Todos", false);
     $("#guest-box").scrollIntoView({ behavior: "smooth", block: "center" });
     setTimeout(() => $("#nombre-main").focus(), 250);
   });
@@ -422,6 +449,11 @@ function openDialog() {
     <li>🥤 ${esc(bebida.nombre)}</li>`;
   $("#nombre").value = $("#nombre-main").value;
   $("#notas").value = $("#notas-main").value;
+  const esBola = state.sel.postre === "bola-de-helado";
+  $("#flavor-field").hidden = !esBola;
+  $("#sabor-helado").value = $("#sabor-helado-main").value;
+  $("#sabor-helado").closest(".field").classList.remove("is-invalid");
+  $("#sabor-err").hidden = true;
   $("#nombre").closest(".field").classList.remove("is-invalid");
   $("#nombre-err").hidden = true;
   $("#form").hidden = false;
@@ -430,13 +462,17 @@ function openDialog() {
   $("#dlg").showModal();
   if (!$("#nombre").value.trim()) {
     setTimeout(() => $("#nombre").focus(), 50);
+  } else if (esBola && !$("#sabor-helado").value.trim() && !$("#notas").value.trim()) {
+    setTimeout(() => $("#sabor-helado").focus(), 50);
   }
 }
 
 async function submit(e) {
   e.preventDefault();
   const nombre = $("#nombre").value.trim();
-  const notas = $("#notas").value.trim();
+  const notasBase = $("#notas").value.trim();
+  const esBola = state.sel.postre === "bola-de-helado";
+  const saborHelado = esBola ? $("#sabor-helado").value.trim() : "";
   const errBox = $("#form-error");
 
   if (!nombre) {
@@ -445,6 +481,15 @@ async function submit(e) {
     $("#nombre").focus();
     return;
   }
+
+  if (esBola && !saborHelado && !notasBase) {
+    $("#sabor-helado").closest(".field").classList.add("is-invalid");
+    $("#sabor-err").hidden = false;
+    $("#sabor-helado").focus();
+    return;
+  }
+
+  const notas = (saborHelado ? `Sabor bola de helado: ${saborHelado}${notasBase ? " · " + notasBase : ""}` : notasBase).slice(0, 300);
 
   // Verificar si desde este mismo celular ya enviaron con ese nombre
   const enviados = getSentOrders();
@@ -489,8 +534,10 @@ async function submit(e) {
     localStorage.removeItem(LS_DRAFT);
     $("#nombre-main").value = "";
     $("#notas-main").value = "";
+    $("#sabor-helado-main").value = "";
     $("#nombre").value = "";
     $("#notas").value = "";
+    $("#sabor-helado").value = "";
     applyFilter();
     update();
     showSentOrders();

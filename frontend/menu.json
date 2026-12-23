@@ -1023,6 +1023,18 @@
       ]
     },
     {
+      "id": "bola-de-helado",
+      "nombre": "Bola de Helado",
+      "categoria": "Helados",
+      "subcategoria": "Bola de helado",
+      "precio": 7000,
+      "imagen": "",
+      "descripcion": "Una bola del sabor que quieras (escríbelo en la casilla de sabor o en comentarios).",
+      "alergenos": [
+        "leche"
+      ]
+    },
+    {
       "id": "helado-samy",
       "nombre": "Samy",
       "categoria": "Helados",
