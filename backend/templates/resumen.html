@@ -57,7 +57,7 @@
       {% for c in r.consolidado %}
         <tr>
           <td class="num"><span class="qty">{{ c.cantidad }}x</span></td>
-          <td>{{ c.nombre }}<span class="tag">{{ 'postre' if c.tipo == 'postre' else 'bebida' }}</span>
+          <td>{{ c.nombre }}<span class="tag">{{ 'postre' if c.tipo == 'postre' else ('extra' if c.tipo == 'extra' else 'bebida') }}</span>
               <div class="who">{{ c.personas | join(', ') }}</div></td>
           <td class="num hide-sm">{{ cop(c.precio) }}</td>
           <td class="num">{{ cop(c.subtotal) }}</td>
@@ -81,6 +81,9 @@
         <tr>
           <td><b>{{ p.nombre }}</b><div class="who">{{ p.timestamp[11:16] }}</div></td>
           <td>🍨 {{ p.postre.nombre }}<br>🥤 {{ p.bebida.nombre }}
+            {% for e in p.extras or [] %}
+              <br>🍦 {{ e.nombre }}{% if e.sabor %} · {{ e.sabor }}{% endif %}
+            {% endfor %}
             {% if p.notas %}<div class="notas">⚠️ {{ p.notas }}</div>{% endif %}</td>
           <td class="num">{{ cop(p.total) }}</td>
         </tr>

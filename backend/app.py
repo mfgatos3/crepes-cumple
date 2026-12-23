@@ -106,7 +106,25 @@ def construir_resumen(pedidos: list[dict]) -> dict:
             )
             c["cantidad"] += 1
             c["personas"].append(p["nombre"])
-    items = sorted(consolidado.values(), key=lambda c: (c["tipo"] != "postre", -c["cantidad"], c["nombre"]))
+        for extra in p.get("extras") or []:
+            sabor = str(extra.get("sabor", "") or "").strip()
+            nombre = str(extra.get("nombre", "Bola de Helado"))
+            clave = f"extra:{extra.get('id', nombre)}:{normalizar(sabor)}"
+            c = consolidado.setdefault(
+                clave,
+                {
+                    "id": clave,
+                    "nombre": f"{nombre} ({sabor})" if sabor else nombre,
+                    "tipo": "extra",
+                    "precio": int(extra["precio"]),
+                    "cantidad": 0,
+                    "personas": [],
+                },
+            )
+            c["cantidad"] += 1
+            c["personas"].append(p["nombre"])
+    orden = {"postre": 0, "extra": 1, "bebida": 2}
+    items = sorted(consolidado.values(), key=lambda c: (orden.get(c["tipo"], 9), -c["cantidad"], c["nombre"]))
     for c in items:
         c["subtotal"] = c["cantidad"] * c["precio"]
     total = sum(p["total"] for p in pedidos)
@@ -165,7 +183,27 @@ def crear_pedido():
     if not bebida or bebida.get("categoria") != "Bebidas":
         return error("Bebida inválida.")
 
-    total = int(postre["precio"]) + int(bebida["precio"])
+    extras_raw = data.get("extras") or []
+    if not isinstance(extras_raw, list):
+        return error("Adiciones inválidas.")
+    extras = []
+    for ex in extras_raw:
+        if not isinstance(ex, dict):
+            return error("Adición inválida.")
+        prod = menu.get(str(ex.get("id", "")).strip())
+        if not prod:
+            return error("Adición inválida.")
+        sabor = re.sub(r"\s+", " ", str(ex.get("sabor", "") or "")).strip()
+        if len(sabor) > 100:
+            return error("El sabor es demasiado largo (máx. 100 caracteres).")
+        extras.append({
+            "id": prod["id"],
+            "nombre": prod["nombre"],
+            "sabor": sabor,
+            "precio": int(prod["precio"]),
+        })
+
+    total = int(postre["precio"]) + int(bebida["precio"]) + sum(e["precio"] for e in extras)
     if max_combo > 0 and total > max_combo:
         return error("Esa combinación no está disponible. Elige otra opción para tu combo.")
 
@@ -174,6 +212,7 @@ def crear_pedido():
         "nombre": nombre,
         "postre": {"id": postre["id"], "nombre": postre["nombre"], "precio": int(postre["precio"])},
         "bebida": {"id": bebida["id"], "nombre": bebida["nombre"], "precio": int(bebida["precio"])},
+        "extras": extras,
         "total": total,
         "notas": notas,
         "timestamp": datetime.now().isoformat(timespec="seconds"),
@@ -198,6 +237,7 @@ def crear_pedido():
         "nombre": pedido["nombre"],
         "postre": {"id": postre["id"], "nombre": postre["nombre"]},
         "bebida": {"id": bebida["id"], "nombre": bebida["nombre"]},
+        "extras": [{"id": e["id"], "nombre": e["nombre"], "sabor": e["sabor"]} for e in extras],
         "notas": pedido["notas"],
         "timestamp": pedido["timestamp"],
     }
